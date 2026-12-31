@@ -14,6 +14,234 @@ document.addEventListener('DOMContentLoaded', () => {
 
     // ================= IMPERIALES =================
     {
+      id: 'imperial-alpaca-cuero-crudo-premium',
+      name: 'Imperial Alpaca Cuero Crudo',
+      fileName: 'WhatsApp Image 2026-12-30 at 4.05.32 PM.jpeg',
+      category: 'imperial',
+      badge: 'Cuero Crudo',
+      prices: {
+        mayorista: '$35.000',
+        minorista: '$60.000'
+      },
+      shortDesc: 'Mate imperial en cuero crudo natural con virola de alpaca cincelada y base con bolitas.',
+      fullDesc: 'Mate imperial artesanal forrado en cuero crudo natural con costura trenzada a mano. Virola maciza de alpaca cincelada con guarda pampa y base reforzada de 4 patas con bolitas de alpaca.',
+      specs: {
+        virola: 'Alpaca Cincelada Guarda Pampa',
+        cuerpo: 'Calabaza Seleccionada',
+        cuero: 'Cuero Crudo Natural Trenzado',
+        base: '4 Patas con Zócalo y Bolitas de Alpaca'
+      }
+    },
+    {
+      id: 'imperial-animal-print-bronce-bolita',
+      name: 'Imperial Animal Print Bronce',
+      fileName: 'WhatsApp Image 2026-12-30 at 4.05.37 PM.jpeg',
+      category: 'imperial',
+      badge: 'Animal Print',
+      prices: {
+        mayorista: '$30.000',
+        minorista: '$55.000'
+      },
+      shortDesc: 'Cuero animal print con virola de bronce cincelada y base con bolitas doradas.',
+      fullDesc: 'Mate imperial exclusivo forrado en cuero con pelo estampado animal print. Virola de bronce cincelado artesanal y base de 4 patas con zócalos labrados y bolitas de bronce.',
+      specs: {
+        virola: 'Bronce Cincelado Artesanal',
+        cuerpo: 'Calabaza Gruesa',
+        cuero: 'Cuero con Pelo Animal Print',
+        base: 'Patas con Zócalo y Bolitas de Bronce'
+      }
+    },
+    {
+      id: 'imperial-negro-tallado-bolita',
+      name: 'Imperial Negro Tallado con Bolita',
+      fileName: 'WhatsApp Image 2026-12-30 at 4.05.39 PM (1).jpeg',
+      category: 'imperial',
+      badge: 'Cuero Tallado',
+      prices: {
+        mayorista: '$30.000',
+        minorista: '$55.000'
+      },
+      shortDesc: 'Cuero negro tallado artesanalmente con virola cincelada y base con bolitas.',
+      fullDesc: 'Mate imperial en cuero vacuno negro con diseño floral tallado en relieve. Virola de alpaca cincelada, costura reforzada y base de 4 patas con zócalos labrados y bolitas.',
+      specs: {
+        virola: 'Alpaca Cincelada',
+        cuerpo: 'Calabaza Brasilera',
+        cuero: 'Cuero Negro Tallado en Relieve',
+        base: 'Patas con Zócalo y Bolitas'
+      }
+    },
+    {
+      id: 'imperial-negro-liso-bolita',
+      name: 'Imperial Negro Liso con Bolita',
+      fileName: 'WhatsApp Image 2026-12-30 at 4.05.39 PM (2).jpeg',
+      category: 'imperial',
+      badge: 'Clásico & Bolitas',
+      prices: {
+        mayorista: '$26.000',
+        minorista: '$52.000'
+      },
+      shortDesc: 'Cuero negro liso con virola de alpaca cincelada y base de 4 patas con bolitas.',
+      fullDesc: 'Mate imperial sobrio y elegante en cuero vacuno negro liso. Cuenta con virola de alpaca cincelada a mano y base de 4 patas con zócalos labrados y bolitas.',
+      specs: {
+        virola: 'Alpaca Cincelada',
+        cuerpo: 'Calabaza Seleccionada',
+        cuero: 'Cuero Vacuno Negro Liso',
+        base: 'Patas con Zócalo y Bolitas'
+      }
+    },
+    {
+      id: 'imperial-alpaca-tallado-base-cincelada',
+      name: 'Imperial Alpaca Tallado Base Cincelada',
+      fileName: 'WhatsApp Image 2026-12-30 at 4.05.41 PM (1).jpeg',
+      category: 'imperial',
+      badge: 'Base Cincelada',
+      prices: {
+        mayorista: '$30.000',
+        minorista: '$55.000'
+      },
+      shortDesc: 'Cuero suela tallado con virola de alpaca cincelada y base circular metálica.',
+      fullDesc: 'Mate imperial en cuero color suela con tallado artesanal de hojas, virola de alpaca cincelada y base circular maciza de alpaca.',
+      specs: {
+        virola: 'Alpaca Cincelada',
+        cuerpo: 'Calabaza Gruesa',
+        cuero: 'Cuero Suela Tallado',
+        base: 'Base Circular de Alpaca'
+      }
+    },
+    {
+      id: 'imperial-alpaca-tiento-bolita',
+      name: 'Imperial Alpaca Costura Tiento',
+      fileName: 'WhatsApp Image 2026-12-30 at 4.05.41 PM (2).jpeg',
+      category: 'imperial',
+      badge: 'Costura Tiento',
+      prices: {
+        mayorista: '$30.000',
+        minorista: '$55.000'
+      },
+      shortDesc: 'Cuero marrón con costura en tiento, virola de alpaca cincelada y base con bolitas.',
+      fullDesc: 'Mate imperial en cuero vacuno marrón oscuro con distintiva costura cruzada en tiento. Virola de alpaca cincelada y base metálica con bolitas.',
+      specs: {
+        virola: 'Alpaca Cincelada',
+        cuerpo: 'Calabaza Seleccionada',
+        cuero: 'Cuero Marrón Costura Tiento',
+        base: 'Base Metálica con Bolitas'
+      }
+    },
+    {
+      id: 'imperial-alpaca-tiento-tallado',
+      name: 'Imperial Alpaca Tiento y Tallado',
+      fileName: 'WhatsApp Image 2026-12-30 at 4.05.41 PM.jpeg',
+      category: 'imperial',
+      badge: 'Artesanal',
+      prices: {
+        mayorista: '$30.000',
+        minorista: '$55.000'
+      },
+      shortDesc: 'Cuero suela tallado con costura en tiento, virola de alpaca y base circular.',
+      fullDesc: 'Mate imperial en cuero color suela que combina tallado artesanal de hojas con costura frontal en tiento, virola de alpaca cincelada y base circular.',
+      specs: {
+        virola: 'Alpaca Cincelada',
+        cuerpo: 'Calabaza Gruesa',
+        cuero: 'Cuero Suela Tallado y Tiento',
+        base: 'Base Circular de Alpaca'
+      }
+    },
+    {
+      id: 'imperial-acero-negro-pampa',
+      name: 'Imperial Acero Negro Pampa',
+      fileName: 'WhatsApp Image 2026-12-30 at 4.05.42 PM (1).jpeg',
+      category: 'imperial',
+      badge: 'Acero Inoxidable',
+      prices: {
+        mayorista: '$17.000',
+        minorista: '$30.000'
+      },
+      shortDesc: 'Cuero negro liso con virola de acero inoxidable grabada guarda pampa.',
+      fullDesc: 'Mate imperial en cuero negro liso con virola de acero inoxidable grabada con guarda pampa y base de 4 patas firmes forradas al tono.',
+      specs: {
+        virola: 'Acero Inoxidable Guarda Pampa',
+        cuerpo: 'Calabaza Seleccionada',
+        cuero: 'Cuero Negro Liso',
+        base: '4 Patas Forradas'
+      }
+    },
+    {
+      id: 'imperial-alpaca-guayaba-pampa',
+      name: 'Imperial Alpaca Guayaba Pampa',
+      fileName: 'WhatsApp Image 2026-12-30 at 4.05.42 PM.jpeg',
+      category: 'imperial',
+      badge: 'Alpaca Cincelada',
+      prices: {
+        mayorista: '$30.000',
+        minorista: '$55.000'
+      },
+      shortDesc: 'Cuero marrón con virola de alpaca cincelada y base de 4 patas firmes.',
+      fullDesc: 'Mate imperial en cuero vacuno marrón rojizo con virola de alpaca cincelada a mano y base de 4 patas firmes con costura reforzada.',
+      specs: {
+        virola: 'Alpaca Cincelada',
+        cuerpo: 'Calabaza Gruesa',
+        cuero: 'Cuero Marrón Rojizo',
+        base: '4 Patas Forradas'
+      }
+    },
+    {
+      id: 'imperial-suela-tallado-bolita',
+      name: 'Imperial Suela Tallado con Bolita',
+      fileName: 'WhatsApp Image 2026-12-30 at 4.05.43 PM (1).jpeg',
+      category: 'imperial',
+      badge: 'Tallado & Bolitas',
+      prices: {
+        mayorista: '$30.000',
+        minorista: '$55.000'
+      },
+      shortDesc: 'Cuero suela tallado con virola de alpaca guarda pampa y base con bolitas.',
+      fullDesc: 'Mate imperial en cuero suela con diseño floral tallado en relieve, virola de alpaca con guarda pampa y base de 4 patas con zócalos y bolitas.',
+      specs: {
+        virola: 'Alpaca Guarda Pampa',
+        cuerpo: 'Calabaza Seleccionada',
+        cuero: 'Cuero Suela Tallado',
+        base: 'Patas con Zócalo y Bolitas'
+      }
+    },
+    {
+      id: 'imperial-pelota-suela-bolita',
+      name: 'Imperial Pelota Suela con Bolita',
+      fileName: 'WhatsApp Image 2026-12-30 at 4.05.43 PM (3).jpeg',
+      category: 'imperial',
+      badge: 'Diseño Pelota',
+      prices: {
+        mayorista: '$30.000',
+        minorista: '$55.000'
+      },
+      shortDesc: 'Cuero suela grabado pelota de fútbol con virola de alpaca y base con bolitas.',
+      fullDesc: 'Mate imperial en cuero color suela con grabado hexagonal estilo pelota de fútbol, virola de alpaca cincelada y base de 4 patas con bolitas.',
+      specs: {
+        virola: 'Alpaca Cincelada',
+        cuerpo: 'Calabaza Gruesa',
+        cuero: 'Cuero Suela Grabado Pelota',
+        base: 'Patas con Zócalo y Bolitas'
+      }
+    },
+    {
+      id: 'imperial-pelota-alpaca-bolita',
+      name: 'Imperial Pelota Alpaca con Bolita',
+      fileName: 'WhatsApp Image 2026-12-30 at 4.05.44 PM.jpeg',
+      category: 'imperial',
+      badge: 'Edición Fútbol',
+      prices: {
+        mayorista: '$30.000',
+        minorista: '$55.000'
+      },
+      shortDesc: 'Cuero marrón grabado pelota con virola de alpaca labrada y base con bolitas.',
+      fullDesc: 'Mate imperial edición fútbol en cuero marrón grabado, virola de alpaca labrada con detalles artesanales y base de 4 patas con bolitas.',
+      specs: {
+        virola: 'Alpaca Labrada',
+        cuerpo: 'Calabaza Seleccionada',
+        cuero: 'Cuero Marrón Grabado Pelota',
+        base: 'Patas con Zócalo y Bolitas'
+      }
+    },
+    {
       id: 'imperial-con-diseno',
       name: 'Imperial con Diseño',
       fileName: 'imperial con diseño.jpeg',
@@ -243,6 +471,196 @@ document.addEventListener('DOMContentLoaded', () => {
     },
 
     // ================= TORPEDOS =================
+    {
+      id: 'torpedo-alpaca-cuero-crudo-bolita',
+      name: 'Torpedo Alpaca Cuero Crudo',
+      fileName: 'WhatsApp Image 2026-12-30 at 4.05.33 PM.jpeg',
+      category: 'torpedo',
+      badge: 'Cuero Crudo',
+      prices: {
+        mayorista: '$35.000',
+        minorista: '$60.000'
+      },
+      shortDesc: 'Torpedo en cuero crudo trenzado con virola y base con bolita de alpaca.',
+      fullDesc: 'Mate torpedo artesanal forrado en cuero crudo natural con costura trenzada a mano. Virola de alpaca cincelada y base de 4 patas con zócalo y bolita de alpaca.',
+      specs: {
+        virola: 'Alpaca Cincelada',
+        cuerpo: 'Calabaza Seleccionada',
+        cuero: 'Cuero Crudo Natural Trenzado',
+        base: '4 Patas con Base y Bolita de Alpaca'
+      }
+    },
+    {
+      id: 'torpedo-animal-print-bronce-bolita',
+      name: 'Torpedo Animal Print Bronce Bolita',
+      fileName: 'WhatsApp Image 2026-12-30 at 4.05.38 PM.jpeg',
+      category: 'torpedo',
+      badge: 'Animal Print',
+      prices: {
+        mayorista: '$24.000',
+        minorista: '$45.000'
+      },
+      shortDesc: 'Torpedo animal print con virola de bronce y base de 4 patas con bolitas.',
+      fullDesc: 'Mate torpedo forrado en cuero con pelo estampado animal print, virola de bronce cincelada y base de 4 patas con zócalo y bolitas doradas.',
+      specs: {
+        virola: 'Bronce Cincelado',
+        cuerpo: 'Calabaza Gruesa',
+        cuero: 'Cuero con Pelo Animal Print',
+        base: 'Patas con Zócalo y Bolitas'
+      }
+    },
+    {
+      id: 'torpedo-animal-print-bronce',
+      name: 'Torpedo Animal Print Bronce',
+      fileName: 'WhatsApp Image 2026-12-30 at 4.05.39 PM.jpeg',
+      category: 'torpedo',
+      badge: 'Animal Print',
+      prices: {
+        mayorista: '$24.000',
+        minorista: '$45.000'
+      },
+      shortDesc: 'Torpedo animal print con virola de bronce cincelada y 4 patas firmes.',
+      fullDesc: 'Mate torpedo en cuero con pelo animal print, virola de bronce cincelado artesanal y base de 4 patas firmes forradas.',
+      specs: {
+        virola: 'Bronce Cincelado',
+        cuerpo: 'Calabaza Seleccionada',
+        cuero: 'Cuero con Pelo Animal Print',
+        base: '4 Patas Forradas'
+      }
+    },
+    {
+      id: 'torpedo-bronce-colores',
+      name: 'Torpedo Bronce Clásico (3 Colores)',
+      fileName: 'WhatsApp Image 2026-12-30 at 4.05.40 PM (1).jpeg',
+      category: 'torpedo',
+      badge: 'Varios Colores',
+      prices: {
+        mayorista: '$19.000',
+        minorista: '$40.000'
+      },
+      shortDesc: 'Torpedo en cuero liso (negro, suela o marrón) con virola de bronce cincelada.',
+      fullDesc: 'Mate torpedo clásico disponible en cuero vacuno negro, suela o marrón oscuro. Virola de bronce cincelada y base de 4 patas firmes.',
+      specs: {
+        virola: 'Bronce Cincelado',
+        cuerpo: 'Calabaza Seleccionada',
+        cuero: 'Cuero Liso (Negro / Suela / Marrón)',
+        base: '4 Patas Forradas'
+      }
+    },
+    {
+      id: 'torpedo-alpaca-floreado-marrón',
+      name: 'Torpedo Alpaca Floreado',
+      fileName: 'WhatsApp Image 2026-12-30 at 4.05.40 PM (2).jpeg',
+      category: 'torpedo',
+      badge: 'Alpaca Cincelada',
+      prices: {
+        mayorista: '$19.000',
+        minorista: '$40.000'
+      },
+      shortDesc: 'Torpedo en cuero marrón oscuro con virola de alpaca cincelada motivo floral.',
+      fullDesc: 'Mate torpedo en cuero vacuno marrón oscuro con virola de alpaca cincelada a mano con motivo floral y base de 4 patas firmes.',
+      specs: {
+        virola: 'Alpaca Cincelada Floral',
+        cuerpo: 'Calabaza Seleccionada',
+        cuero: 'Cuero Vacuno Marrón',
+        base: '4 Patas Forradas'
+      }
+    },
+    {
+      id: 'torpedo-alpaca-negro-suela',
+      name: 'Torpedo Alpaca (Negro / Suela)',
+      fileName: 'WhatsApp Image 2026-12-30 at 4.05.40 PM.jpeg',
+      category: 'torpedo',
+      badge: 'Alpaca',
+      prices: {
+        mayorista: '$19.000',
+        minorista: '$40.000'
+      },
+      shortDesc: 'Torpedo en cuero liso negro o suela con virola de alpaca cincelada.',
+      fullDesc: 'Mate torpedo disponible en cuero negro o suela con virola de alpaca cincelada y base de 4 patas firmes.',
+      specs: {
+        virola: 'Alpaca Cincelada',
+        cuerpo: 'Calabaza Seleccionada',
+        cuero: 'Cuero Liso (Negro / Suela)',
+        base: '4 Patas Forradas'
+      }
+    },
+    {
+      id: 'torpedo-bronce-tallado-suela',
+      name: 'Torpedo Bronce Tallado Suela',
+      fileName: 'WhatsApp Image 2026-12-30 at 4.05.42 PM (2).jpeg',
+      category: 'torpedo',
+      badge: 'Cuero Tallado',
+      prices: {
+        mayorista: '$24.000',
+        minorista: '$45.000'
+      },
+      shortDesc: 'Torpedo en cuero suela tallado a mano con virola de bronce cincelada.',
+      fullDesc: 'Mate torpedo en cuero color suela con tallado artesanal en relieve, virola de bronce cincelada y base de 4 patas firmes.',
+      specs: {
+        virola: 'Bronce Cincelado',
+        cuerpo: 'Calabaza Gruesa',
+        cuero: 'Cuero Suela Tallado',
+        base: '4 Patas Forradas'
+      }
+    },
+    {
+      id: 'torpedo-bronce-tallado-hojas',
+      name: 'Torpedo Bronce Tallado Hojas',
+      fileName: 'WhatsApp Image 2026-12-30 at 4.05.43 PM.jpeg',
+      category: 'torpedo',
+      badge: 'Tallado Artesanal',
+      prices: {
+        mayorista: '$24.000',
+        minorista: '$45.000'
+      },
+      shortDesc: 'Torpedo en cuero suela con tallado de hojas y virola de bronce cincelada.',
+      fullDesc: 'Mate torpedo artesanal en cuero suela con diseño de hojas tallado a mano, virola de bronce cincelada y base de 4 patas firmes.',
+      specs: {
+        virola: 'Bronce Cincelado',
+        cuerpo: 'Calabaza Seleccionada',
+        cuero: 'Cuero Suela Tallado',
+        base: '4 Patas Forradas'
+      }
+    },
+    {
+      id: 'torpedo-alpaca-suela-premium',
+      name: 'Torpedo Alpaca Suela Premium',
+      fileName: 'WhatsApp Image 2026-12-30 at 4.39.10 PM.jpeg',
+      category: 'torpedo',
+      badge: 'Premium',
+      prices: {
+        mayorista: '$30.000',
+        minorista: '$60.000'
+      },
+      shortDesc: 'Torpedo premium en cuero suela con costura en tiento y virola de alpaca gruesa.',
+      fullDesc: 'Mate torpedo de categoría premium en cuero vacuno suela con costura en tiento, virola de alpaca maciza profundamente cincelada y base de 4 patas firmes.',
+      specs: {
+        virola: 'Alpaca Maciza Cincelada',
+        cuerpo: 'Calabaza Gruesa Premium',
+        cuero: 'Cuero Suela Costura Tiento',
+        base: '4 Patas Forradas'
+      }
+    },
+    {
+      id: 'torpedo-alpaca-suela-campo',
+      name: 'Torpedo Alpaca Suela Edición Campo',
+      fileName: 'WhatsApp Image 2026-12-30 at 4.39.11 PM.jpeg',
+      category: 'torpedo',
+      badge: 'Edición Campo',
+      prices: {
+        mayorista: '$30.000',
+        minorista: '$60.000'
+      },
+      shortDesc: 'Torpedo en cuero suela con virola de alpaca cincelada y costura artesanal.',
+      fullDesc: 'Mate torpedo en cuero vacuno suela con virola de alpaca maciza cincelada a mano, costura en tiento y base de 4 patas firmes.',
+      specs: {
+        virola: 'Alpaca Maciza Cincelada',
+        cuerpo: 'Calabaza Gruesa',
+        cuero: 'Cuero Suela Costura Tiento',
+        base: '4 Patas Forradas'
+      }
+    },
     {
       id: 'torpedo-acero',
       name: 'Torpedo Acero',
@@ -640,6 +1058,9 @@ document.addEventListener('DOMContentLoaded', () => {
               <span class="price-pill-label">Mayorista:</span>
               <span class="price-pill-val">${mate.prices.mayorista}</span>
             </div>
+          </div>
+          <div class="card-cuotas-note">
+            <i class="fa-regular fa-credit-card"></i> 3 cuotas sin interés con tarjeta (por menor)
           </div>
 
           <p class="mate-card-summary">${mate.shortDesc}</p>
